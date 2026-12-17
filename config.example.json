@@ -1,0 +1,59 @@
+{
+  "audio": {
+    "input_device": null,
+    "sample_rate": 16000,
+    "rms_threshold": 0.015,
+    "vad": "energy"
+  },
+  "vosk": {
+    "model_path": "models/vosk-model-small-en-us-0.15",
+    "max_bar": 64,
+    "loop_max": 32,
+    "word_limit": 20
+  },
+  "wake": {
+    "enabled": true,
+    "words": ["hey logic", "computer"],
+    "armed_window_s": 6.0,
+    "stop_words": ["stop"]
+  },
+  "debounce_s": 0.45,
+  "recording_guard": true,
+  "listening_on_launch": false,
+  "hotkey": "ctrl+alt+l",
+  "pedal": {
+    "enabled": false,
+    "port": null,
+    "type": "cc",
+    "number": 64,
+    "channel": null,
+    "debounce_s": 0.3
+  },
+  "midi": {
+    "out_port": "IAC Driver Bus 1",
+    "clock_port": "IAC Driver Bus 1",
+    "channel": 16,
+    "fallback_bpm": 120,
+    "beats_per_bar": 4,
+    "fps": 25,
+    "smpte_offset_hours": 1,
+    "mmc_device_id": 127,
+    "event_gap_s": 0.15,
+    "assume_cycle_on": false
+  },
+  "redo": {
+    "discard_mode": "discard_cc",
+    "rewind": "auto",
+    "event_gap_s": 0.15
+  },
+  "ai": {
+    "enabled": false,
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2",
+    "api_key_env": "LOGIC_VOICE_AI_API_KEY",
+    "timeout_s": 30
+  },
+  "ui": "auto",
+  "log_level": "INFO"
+}
